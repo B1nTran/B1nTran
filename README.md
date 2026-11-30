@@ -1,9 +1,9 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:065f46,100:10b981&height=190&section=header&text=Tr%E1%BA%A7n%20Th%C3%A0nh%20Danh&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Roblox%20Scripter%20%E2%80%A2%20Rust%20%26%20Tauri%20Builder%20%E2%80%A2%20Freelance%20Developer&descAlignY=60&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:065f46,100:10b981&height=190&section=header&text=Tr%E1%BA%A7n%20Th%C3%A0nh%20Danh&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Roblox%20Scripter%20%E2%80%A2%20Developer&descAlignY=60&descSize=16" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=10B981&center=true&vCenter=true&width=600&lines=Xin+ch%C3%A0o!+M%C3%ACnh+l%C3%A0+Tr%E1%BA%A7n+Th%C3%A0nh+Danh+(B1nTran);Sinh+ng%C3%A0y+31%2F10%2F2009+%E2%80%A2+L%E1%BA%ADp+tr%C3%ACnh+vi%C3%AAn+t%E1%BB%B1+do;Roblox+Luau+Scripter+%7C+Rust+%26+Tauri+v2+Developer)](https://github.com/B1nTran)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Roboto&weight=600&size=18&pause=1200&color=10B981&center=true&vCenter=true&width=620&lines=Xin+ch%C3%A0o!+M%C3%ACnh+l%C3%A0+Tr%E1%BA%A7n+Th%C3%A0nh+Danh+(B1nTran);Sinh+ng%C3%A0y+31%2F10%2F2009+%E2%80%A2+Developer;Roblox+Scripter+%E2%80%A2+L%E1%BA%ADp+tr%C3%ACnh+vi%C3%AAn+t%E1%BB%B1+do)](https://github.com/B1nTran)
 
 </div>
 
@@ -13,7 +13,7 @@
 
 - 🧑‍💻 **Họ tên:** Trần Thành Danh (`B1nTran`)
 - 🎂 **Ngày sinh:** `31/10/2009`
-- 🎮 **Vai trò chính:** **Roblox Scripter (Luau)** & **Lập trình viên tự do (Freelance Developer)**
+- 🎮 **Vai trò:** **Roblox Scripter** & **Developer** (Lập trình viên tự do)
 - 🦀 **Đam mê công nghệ:** Xây dựng các ứng dụng desktop siêu nhẹ bằng **Rust & Tauri v2**, tối ưu hiệu năng hệ thống, và thiết kế gameplay/hệ thống backend mượt mà trên **Roblox Studio**.
 - ⚡ **Phong cách làm việc:** Gọn nhẹ, thực dụng, ưu tiên tốc độ, trải nghiệm người dùng và code sạch dễ bảo trì.
 
