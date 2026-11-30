@@ -38,15 +38,6 @@
 
 ---
 
-### 🚀 Dự án nổi bật (Featured Projects)
-
-| Dự án | Mô tả | Công nghệ |
-| :--- | :--- | :--- |
-| **[B1n-Pad](https://github.com/B1nTran/B1n-Pad)** | Vở ghi học tập thông minh (Toán, Lý, Hoá, Sinh, Tiếng Anh) tối ưu siêu nhẹ | `Rust` `Tauri v2` `JavaScript` |
-| **[B1nHabits](https://github.com/B1nTran/B1nHabits)** | Ứng dụng theo dõi thói quen hằng ngày, Focus Timer, Gamification XP & AI Coach | `Rust` `Tauri v2` `Web Audio` |
-
----
-
 ### 📊 Thống kê GitHub
 
 <div align="center">
