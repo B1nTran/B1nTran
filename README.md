@@ -38,15 +38,6 @@
 
 ---
 
-### 📊 Thống kê GitHub
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=B1nTran&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=B1nTran&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="165" />
-</div>
-
----
-
 <div align="center">
   <sub>✨ Made with ❤️ by <b>Trần Thành Danh (B1nTran)</b> • 31/10/2009</sub>
 </div>
