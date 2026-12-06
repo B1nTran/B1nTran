@@ -31,7 +31,6 @@
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 </p>
----
 
 <div align="center">
   <sub>✨ Made with ❤️ by <b>Trần Thành Danh (B1nTran)</b> • 31/10/2009</sub>
