@@ -31,11 +31,6 @@
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 </p>
-
-- **Game Development (Roblox):** Luau scripting, Client-Server architecture (`RemoteEvent` / `RemoteFunction`), DataStore, Combat & Inventory systems, UI/UX tweening, tối ưu lag & anti-exploit.
-- **Desktop & Systems:** **Rust**, **Tauri v2**, WebView2, đóng gói bộ cài `.exe` / `.msi` tự động qua GitHub Actions.
-- **Web & Tooling:** JavaScript, HTML/CSS, Node.js, tự động hoá workflow.
-
 ---
 
 <div align="center">
