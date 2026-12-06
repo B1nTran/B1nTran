@@ -14,10 +14,6 @@
 - 🧑‍💻 **Họ tên:** Trần Thành Danh (`B1nTran`)
 - 🎂 **Ngày sinh:** `31/10/2009`
 - 🎮 **Vai trò:** **Developer** (Lập trình viên tự do)
-- 🦀 **Đam mê công nghệ:** Xây dựng các ứng dụng desktop siêu nhẹ bằng **Rust & Tauri v2**, tối ưu hiệu năng hệ thống, và thiết kế gameplay/hệ thống backend mượt mà trên **Roblox Studio**.
-- ⚡ **Phong cách làm việc:** Gọn nhẹ, thực dụng, ưu tiên tốc độ, trải nghiệm người dùng và code sạch dễ bảo trì.
-
----
 
 ### 🛠️ Ngôn ngữ & Công nghệ (Tech Stack)
 
