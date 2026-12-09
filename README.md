@@ -8,16 +8,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=10B981&center=true&vCenter=true&width=650&lines=Xin+ch%C3%A0o!+M%C3%ACnh+l%C3%A0+Tr%E1%BA%A7n+Th%C3%A0nh+Danh+(B1nTran);Sinh+ng%C3%A0y+31%2F10%2F2009+%E2%80%A2+Independent+Developer;Luau+%E2%80%A2+Rust+%E2%80%A2+Tauri+%E2%80%A2+Web+Development" alt="Typing SVG" />
 </a>
 
-<br/>
-
-<!-- Profile Views & Badges -->
-<p>
-  <img src="https://komarev.com/ghpvc/?username=B1nTran&label=L%C6%B0%E1%BB%A3t%20xem&color=10b981&style=for-the-badge" alt="Profile Views" />
-  <a href="https://github.com/B1nTran?tab=followers">
-    <img src="https://img.shields.io/github/followers/B1nTran?label=Followers&style=for-the-badge&color=0f172a&logo=github" alt="Followers" />
-  </a>
-</p>
-
 </div>
 
 ---
@@ -36,7 +26,7 @@
       </ul>
     </td>
     <td width="45%" align="center">
-      <!-- Bảng giả lập Terminal -->
+      <!-- Thống kê GitHub -->
       <img src="https://github-readme-stats.vercel.app/api?username=B1nTran&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=10b981&icon_color=10b981&text_color=c9d1d9" width="100%" alt="GitHub Stats" />
     </td>
   </tr>
@@ -66,6 +56,48 @@
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
 
+</div>
+
+---
+
+### 🚀 Dự án nổi bật (Featured Projects)
+
+<table>
+  <tr>
+    <td width="50%">
+      <h4>⚡ <a href="https://github.com/B1nTran/ten-du-an-1">Tên Dự Án 1</a></h4>
+      <p>Ứng dụng Desktop đa nền tảng được xây dựng với <b>Rust</b> và <b>Tauri v2</b>, tập trung vào tốc độ phản hồi nhanh và dung lượng gọn nhẹ.</p>
+      <code>Rust</code> <code>Tauri v2</code> <code>TypeScript</code>
+    </td>
+    <td width="50%">
+      <h4>🧩 <a href="https://github.com/B1nTran/ten-du-an-2">Tên Dự Án 2</a></h4>
+      <p>Hệ thống module / script viết bằng <b>Luau</b> tối ưu hóa cấu trúc mã nguồn, dễ mở rộng và bảo trì lâu dài.</p>
+      <code>Luau</code> <code>Modular</code> <code>Performance</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h4>🌐 <a href="https://github.com/B1nTran/ten-du-an-3">Tên Dự Án 3</a></h4>
+      <p>Công cụ / giao diện web hiện đại sử dụng <b>HTML5</b>, <b>CSS3</b> và <b>JavaScript / Node.js</b> với quy trình tự động hóa qua <b>GitHub Actions</b>.</p>
+      <code>JavaScript</code> <code>Node.js</code> <code>GitHub Actions</code>
+    </td>
+    <td width="50%">
+      <h4>📦 <a href="https://github.com/B1nTran?tab=repositories">Xem tất cả Repositories →</a></h4>
+      <p>Khám phá thêm nhiều mã nguồn thử nghiệm, tiện ích nhỏ và dự án cá nhân khác trên trang GitHub của mình.</p>
+      <code>Open Source</code> <code>Experiments</code>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <br/>
+  <!-- Thẻ ghim repository tự động: đổi REPO_1 và REPO_2 thành tên repo thật của bạn -->
+  <a href="https://github.com/B1nTran/REPO_1">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=B1nTran&repo=REPO_1&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=10b981&icon_color=10b981&text_color=c9d1d9" alt="Pinned Repo 1" />
+  </a>
+  <a href="https://github.com/B1nTran/REPO_2">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=B1nTran&repo=REPO_2&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=10b981&icon_color=10b981&text_color=c9d1d9" alt="Pinned Repo 2" />
+  </a>
 </div>
 
 ---
