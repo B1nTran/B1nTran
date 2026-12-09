@@ -17,9 +17,7 @@
 - 🏷️ **Họ và tên:** Trần Thành Danh (`B1nTran`)
 - 🎂 **Ngày sinh:** `31/10/2009`
 - 💼 **Vai trò:** **Developer** (Lập trình viên tự do)
-- ⚡ **Đam mê:** Xây dựng ứng dụng Desktop nhẹ, tối ưu hiệu năng với **Rust / Tauri** và phát triển hệ thống bằng **Luau / Web**.
-- 🌱 **Mục tiêu:** Không ngừng học hỏi, tối ưu hóa mã nguồn và tạo ra các sản phẩm thực tế chất lượng cao.
-
+  
 ---
 
 ### 🛠️ Ngôn ngữ & Công nghệ (Tech Stack)
