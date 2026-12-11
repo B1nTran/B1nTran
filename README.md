@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Monochrome Smoke Banner -->
-<img src="./banner.svg" width="100%" alt="Trần Thành Danh — B1nTran" />
+<img src="./banner.svg?v=2" width="100%" alt="Trần Thành Danh — B1nTran" />
 
 <!-- Typing Animation -->
 <a href="https://github.com/B1nTran">
