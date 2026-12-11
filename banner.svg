@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Trần Thành Danh (B1nTran) — Ink Wash Banner">
+  <defs>
+    <!-- Sky / ink-wash backdrop fading seamlessly into GitHub dark (#0d1117) -->
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a0c10"/>
+      <stop offset="45%" stop-color="#1b1f26"/>
+      <stop offset="82%" stop-color="#12161c"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+
+    <!-- Misty pale moonlight glow matching the bright sky behind the avatar -->
+    <radialGradient id="moonGlow" cx="50%" cy="38%" r="42%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#cbd5e1" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Mist ribbon gradient -->
+    <linearGradient id="mistGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#e5e7eb" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="75%" stop-color="#d1d5db" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Ink-wash mountain gradients -->
+    <linearGradient id="mtnFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9ca3af" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1f242c" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="mtnMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4b5563" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#11151b" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="mtnNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#181c22" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="1"/>
+    </linearGradient>
+
+    <!-- Smoke turbulence filter -->
+    <filter id="smokeFilter" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.035" numOctaves="4" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="28" xChannelSelector="R" yChannelSelector="G"/>
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+
+    <!-- Soft blur for distant mist -->
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+
+    <!-- Subtle glow for title -->
+    <filter id="textGlow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Clip rounded corners -->
+    <clipPath id="frame">
+      <rect x="0" y="0" width="900" height="260" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .smoke-a { animation: driftA 24s linear infinite; }
+    .smoke-b { animation: driftB 32s linear infinite; }
+    .smoke-c { animation: driftA 18s linear infinite reverse; }
+    .rain    { animation: rainFall 2.2s linear infinite; }
+    .rain-2  { animation: rainFall 1.7s linear infinite; animation-delay: -0.9s; }
+    .leaf-1  { animation: leafDrift 9s ease-in-out infinite; }
+    .leaf-2  { animation: leafDrift 12s ease-in-out infinite; animation-delay: -4s; }
+    .sword   { animation: swordFloat 5s ease-in-out infinite; }
+    .fade-in { animation: fadeIn 1.4s ease-out both; }
+
+    @keyframes driftA {
+      0%   { transform: translateX(-180px); }
+      100% { transform: translateX(180px); }
+    }
+    @keyframes driftB {
+      0%   { transform: translateX(160px); }
+      100% { transform: translateX(-160px); }
+    }
+    @keyframes rainFall {
+      0%   { transform: translateY(-260px); }
+      100% { transform: translateY(260px); }
+    }
+    @keyframes leafDrift {
+      0%   { transform: translate(0px, 0px) rotate(0deg); opacity: 0; }
+      15%  { opacity: 0.7; }
+      85%  { opacity: 0.6; }
+      100% { transform: translate(-140px, 75px) rotate(-35deg); opacity: 0; }
+    }
+    @keyframes swordFloat {
+      0%, 100% { transform: translateY(0px); }
+      50%      { transform: translateY(-4px); }
+    }
+    @keyframes fadeIn {
+      0%   { opacity: 0; transform: translateY(6px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <!-- Base sky -->
+    <rect width="900" height="260" fill="url(#sky)"/>
+    <ellipse cx="450" cy="95" rx="360" ry="130" fill="url(#moonGlow)"/>
+
+    <!-- Pale moon halo behind mist -->
+    <circle cx="725" cy="64" r="32" fill="#f3f4f6" opacity="0.14" filter="url(#softBlur)"/>
+    <circle cx="725" cy="64" r="20" fill="#f9fafb" opacity="0.22"/>
+
+    <!-- Far ink-wash mountains -->
+    <path d="M0 190 Q110 95 230 155 T470 128 T710 150 T900 118 L900 260 L0 260 Z" fill="url(#mtnFar)"/>
+
+    <!-- Drifting mid smoke layer -->
+    <g class="smoke-a" filter="url(#smokeFilter)" opacity="0.75">
+      <ellipse cx="260" cy="175" rx="280" ry="38" fill="url(#mistGrad)"/>
+      <ellipse cx="660" cy="160" rx="260" ry="34" fill="url(#mistGrad)"/>
+    </g>
+
+    <!-- Mid mountains -->
+    <path d="M0 210 Q140 135 280 185 T560 152 T820 190 L900 170 L900 260 L0 260 Z" fill="url(#mtnMid)"/>
+
+    <!-- Drifting dense foreground mist -->
+    <g class="smoke-b" filter="url(#smokeFilter)" opacity="0.65">
+      <ellipse cx="450" cy="215" rx="360" ry="42" fill="url(#mistGrad)"/>
+      <ellipse cx="140" cy="205" rx="220" ry="30" fill="url(#mistGrad)"/>
+      <ellipse cx="780" cy="210" rx="220" ry="32" fill="url(#mistGrad)"/>
+    </g>
+
+    <!-- Near dark ink mountains -->
+    <path d="M0 232 Q180 182 360 225 T720 205 T900 228 L900 260 L0 260 Z" fill="url(#mtnNear)"/>
+
+    <!-- Extra wispy smoke near bottom edge -->
+    <g class="smoke-c" filter="url(#softBlur)" opacity="0.45">
+      <ellipse cx="450" cy="242" rx="340" ry="22" fill="url(#mistGrad)"/>
+    </g>
+
+    <!-- Subtle vertical rain streaks matching the avatar -->
+    <g stroke="#e5e7eb" stroke-width="0.8" opacity="0.16" class="rain">
+      <line x1="70" y1="10" x2="70" y2="55"/>
+      <line x1="155" y1="80" x2="155" y2="140"/>
+      <line x1="245" y1="25" x2="245" y2="78"/>
+      <line x1="360" y1="110" x2="360" y2="165"/>
+      <line x1="520" y1="30" x2="520" y2="85"/>
+      <line x1="640" y1="95" x2="640" y2="155"/>
+      <line x1="760" y1="20" x2="760" y2="75"/>
+      <line x1="835" y1="120" x2="835" y2="180"/>
+    </g>
+    <g stroke="#d1d5db" stroke-width="0.7" opacity="0.12" class="rain-2">
+      <line x1="110" y1="140" x2="110" y2="195"/>
+      <line x1="295" y1="160" x2="295" y2="215"/>
+      <line x1="435" y1="45" x2="435" y2="95"/>
+      <line x1="585" y1="150" x2="585" y2="210"/>
+      <line x1="705" y1="120" x2="705" y2="175"/>
+      <line x1="865" y1="40" x2="865" y2="95"/>
+    </g>
+
+    <!-- Drifting dark ink leaves matching the avatar -->
+    <path class="leaf-1" d="M770 90 Q780 84 788 92 Q778 96 770 90 Z" fill="#111317" stroke="#9ca3af" stroke-width="0.5"/>
+    <path class="leaf-2" d="M260 72 Q269 67 276 74 Q267 78 260 72 Z" fill="#111317" stroke="#9ca3af" stroke-width="0.5"/>
+
+    <!-- Minimal flying sword silhouette (ngự kiếm) -->
+    <g class="sword" opacity="0.42">
+      <line x1="275" y1="158" x2="625" y2="158" stroke="url(#mistGrad)" stroke-width="1.2"/>
+      <polygon points="625,158 614,155 617,158 614,161" fill="#e5e7eb"/>
+      <polygon points="450,154 454,158 450,162 446,158" fill="#f3f4f6"/>
+    </g>
+
+    <!-- Typography -->
+    <g class="fade-in" text-anchor="middle" font-family="'Times New Roman', Georgia, 'Noto Serif', serif">
+      <text x="450" y="76" font-size="13" letter-spacing="6" fill="#9ca3af">☯  B1NTRAN  ☯</text>
+      <text x="450" y="132" font-size="46" font-weight="700" letter-spacing="2" fill="#f5f5f5" filter="url(#textGlow)">Trần Thành Danh</text>
+      <text x="450" y="190" font-size="15" letter-spacing="2.2" fill="#cbd5e1" font-family="'Segoe UI', system-ui, sans-serif">Ngự Kiếm Mã Nguồn  •  Game &amp; Software Developer</text>
+    </g>
+
+    <!-- Subtle monochrome border -->
+    <rect x="0.5" y="0.5" width="899" height="259" rx="12" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
+  </g>
+</svg>
